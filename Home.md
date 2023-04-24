@@ -1,1 +1,1 @@
-Welcome to the MyMusic wiki!
+Welcome to the MyMusic wiki
